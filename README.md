@@ -14,7 +14,9 @@
 
 [Research overview](docs/RESEARCH_OVERVIEW.md) &nbsp;·&nbsp; [Scientific boundaries](docs/SCIENTIFIC_BOUNDARIES.md) &nbsp;·&nbsp; [Synthetic demonstration](examples/README.md) &nbsp;·&nbsp; [References](docs/REFERENCES.md)
 
-**NEW · 3 NOVEMBER 2026:** [Scientific progress — observational controls, model limitations and independent-review requirements](docs/RESEARCH_PROGRESS_2026_11_03.md)
+**NEW · 30 DECEMBER 2026:** [Research progress — comparative evidence, cross-scale consistency and falsification](docs/RESEARCH_PROGRESS_2026_12_30.md)
+
+[Previous research update — 3 November 2026](docs/RESEARCH_PROGRESS_2026_11_03.md)
 
 **EXPLORATORY RESEARCH** &nbsp;|&nbsp; **PUBLIC OVERVIEW** &nbsp;|&nbsp; **NOT EXPERIMENTAL CONFIRMATION**
 
@@ -84,6 +86,8 @@ python3 -m unittest discover -s tests -v
 The example uses only the Python standard library. It does not implement a detector, infer dark-matter parameters or reproduce the unpublished research machinery.
 
 ## Where this work stands
+
+**December 2026 update:** The wider programme has continued its internal theoretical and computational examination, focusing on comparative evidence, competing hypotheses, cross-scale consistency and meaningful falsification. No new observational detection or independent scientific validation is claimed. [Read the latest public research progress note](docs/RESEARCH_PROGRESS_2026_12_30.md).
 
 **November 2026 update:** The wider private research programme now includes source-pinned observational stress tests, covariance and competing-model diagnostics, and a technical review protocol. These are **not** published full-theory validation results. [Read the public scientific progress note](docs/RESEARCH_PROGRESS_2026_11_03.md).
 
